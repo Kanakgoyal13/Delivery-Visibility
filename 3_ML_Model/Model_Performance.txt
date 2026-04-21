@@ -1,0 +1,36 @@
+============================================================
+SHIPMENT DELAY PREDICTION MODEL - PERFORMANCE REPORT
+============================================================
+
+MODEL TYPE: Random Forest Classifier
+TRAINING DATE: 2026-04-12 16:25:27
+TOTAL SAMPLES: 50
+TRAINING SAMPLES: 40
+TEST SAMPLES: 10
+
+PERFORMANCE METRICS:
+  Accuracy:    60.00%
+  Precision:   0.00%
+  Recall:      0.00%
+  F1-Score:    0.00%
+  ROC-AUC:     43.75%
+
+FEATURES USED:
+  - Weight
+  - Distance
+  - AverageTime
+  - DayOfWeek
+  - Month
+  - DayOfMonth
+  - VehicleType_encoded
+  - Difficulty_encoded
+
+FEATURE IMPORTANCE:
+  Weight              : 0.2659
+  DayOfWeek           : 0.1873
+  Distance            : 0.1794
+  AverageTime         : 0.1209
+  DayOfMonth          : 0.1085
+  Difficulty_encoded  : 0.1021
+  VehicleType_encoded : 0.0358
+  Month               : 0.0000
